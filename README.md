@@ -6,4 +6,4 @@ Sistema informatizado desenvolvido para gerenciar e automatizar as rotinas opera
 ## Tecnologias utilizadas
 * **Java** (Interface gráfica em Swing e lógica de aplicação)
 * **MySQL** (Banco de dados relacional para persistência das informações)
-* **Git e GitHub** (Controle de versão e hospedagem do código-fonte)
+* **Git e GitHub** (Controle de versão e hospedagem do código fonte)
